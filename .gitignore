@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+
+# Node / Next.js
+node_modules/
+.next/
+.env.local
+.env
+
+# General
+.DS_Store
+Thumbs.db
